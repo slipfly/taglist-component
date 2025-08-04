@@ -1,0 +1,17 @@
+.tag {
+    padding: 6px 12px;
+    border-radius: 9999px;
+    background-color: #e5e7eb;
+    cursor: pointer;
+    white-space: nowrap;
+    color: black;
+}
+
+.selected {
+    background-color: #7d97be;
+}
+
+.hidden {
+    visibility: hidden;
+    position: absolute;
+}
